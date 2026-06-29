@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard Issues GitHub</title>
+  <link rel="stylesheet" href="dashboard.css" />
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Dashboard Issues GitHub</h1>
+      <p>Affiche les dernières issues ouvertes d'un dépôt GitHub public.</p>
+    </header>
+
+    <section class="controls">
+      <label>
+        Propriétaire :
+        <input id="owner" value="microsoft" />
+      </label>
+      <label>
+        Dépôt :
+        <input id="repo" value="vscode" />
+      </label>
+      <button id="refresh">Rafraîchir</button>
+    </section>
+
+    <section id="status" class="status"></section>
+
+    <section id="issues" class="issues"></section>
+  </main>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>
